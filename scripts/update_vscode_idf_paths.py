@@ -9,8 +9,8 @@ import sys
 from pathlib import Path
 
 
-DEFAULT_IDF_VERSION = "6.0.2"
-DEFAULT_PYTHON_ENV = "idf6.0_py3.14_env"
+DEFAULT_IDF_VERSION = "6.1.0"
+DEFAULT_PYTHON_ENV = "idf6.1_py3.14_env"
 
 
 def repository_root() -> Path:

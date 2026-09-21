@@ -1,6 +1,6 @@
 # ESP32-S3 Altair 8800 — System Resource Map
 
-Target board: **Waveshare ESP32-S3-Touch-LCD-3.5B** (AXS15231B QSPI LCD, 8 MB PSRAM, ESP-IDF v6.0).
+Target board: **Waveshare ESP32-S3-Touch-LCD-3.5B** (AXS15231B QSPI LCD, 8 MB PSRAM, ESP-IDF v6.1).
 
 ## Cores
 
@@ -76,7 +76,7 @@ The network stack always preempts panel rendering, so a wifi/console packet can 
 ## Build / flash
 
 ```bash
-source $HOME/.espressif/v6.0.2/esp-idf/export.sh
+source $HOME/.espressif/v6.1/esp-idf/export.sh
 ninja -C build -j6 all
 idf.py -p /dev/cu.usbmodem* flash
 ```
